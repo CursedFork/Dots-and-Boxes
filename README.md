@@ -69,5 +69,5 @@ No external dependencies are required.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/math-dots-boxes.git
-cd math-dots-boxes
+git clone https://github.com/yourusername/Dots-and-Boxes.git
+cd Dots-and-Boxes
